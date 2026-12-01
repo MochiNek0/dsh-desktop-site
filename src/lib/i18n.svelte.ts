@@ -218,9 +218,9 @@ const zh: Dict = {
   // ── 连接门户 /go/ ──
   // 这一页不是给访客看的，是给已经装了 app 的人用的，所以文案一律假定
   // 读者面前就有一台开着 dsh desktop 的电脑，不再从头解释这个产品是什么。
-  "go.title": "连接我的电脑 · dsh desktop",
+  "go.title": "dsh desktop 手机连接门户：扫码轻松连接 Windows、macOS 与 Linux 电脑",
   "go.desc":
-    "扫一下 dsh desktop 上的二维码，之后从这一页直接进入自己的 dsh。机器清单只存在你自己的浏览器里。",
+    "扫描 dsh desktop 电脑上的「手机连接」二维码，用手机浏览器打开连接门户，无需安装额外应用，即可进入电脑上运行的 dsh。支持局域网、Tailscale 与 Cloudflare 隧道；机器清单只保存在当前浏览器中，之后打开页面即可进入，无需重复扫码，换手机或清理站点数据后才需要重新添加。",
 
   "go.heading": "连接我的电脑",
   "go.sub": "扫一下电脑上「手机连接」卡片里的二维码。之后每次从这一页点进去就行，不用再扫。",
@@ -489,7 +489,7 @@ const en: Dict = {
   "docs.title": "Docs",
   // Only for <title> and og:title: keep it descriptive while staying near the
   // 50–60 characters typically displayed in search results.
-  "docs.headTitle": "dsh desktop Docs: Install, Phone Access & Shortcuts",
+  "docs.headTitle": "dsh desktop Docs: Setup, Phone Access & Shortcuts Guide",
   "docs.desc":
     "dsh desktop docs for Windows, macOS and Linux: installation, phone access, Quick Ask shortcuts, workspaces, plugins, Safe Mode, FAQ & official app comparisons.",
   "docs.copy": "Copy",
@@ -499,9 +499,9 @@ const en: Dict = {
   "docs.next": "Next",
   "docs.updated": "Last updated {date}",
 
-  "go.title": "Connect to my computer · dsh desktop",
+  "go.title": "dsh desktop Phone Portal: Scan to Connect from Your Phone",
   "go.desc":
-    "Scan the QR code on dsh desktop once, then reach your own dsh from this page. The list of machines lives in your browser only.",
+    "Scan the dsh desktop QR code to connect your phone to the dsh session on your computer over LAN, Tailscale or Cloudflare. Your machines stay in this browser.",
 
   "go.heading": "Connect to my computer",
   "go.sub":
