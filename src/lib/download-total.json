@@ -1,20 +1,11 @@
 {
-	"total": 29389,
+	"total": 29862,
 	"baseline": 364,
 	"baselineNote": "仪表化之前的 GitHub 累计下载量。那段时间没有镜像点击数据，无法追溯去重，所以整段冻结成起点。",
-	"githubCumulative": 29629,
-	"since": "2026-12-09T16:42:44.000Z",
-	"updatedAt": "2026-12-09T16:42:44.000Z",
+	"githubCumulative": 30109,
+	"since": "2026-12-10T18:09:46.000Z",
+	"updatedAt": "2026-12-10T18:09:46.000Z",
 	"windows": [
-		{
-			"from": "2026-09-08T08:05:02.000Z",
-			"to": "2026-09-09T08:08:51.000Z",
-			"site": 26,
-			"githubDelta": 93,
-			"subtracted": 27,
-			"outside": 66,
-			"total": 92
-		},
 		{
 			"from": "2026-09-09T08:08:51.000Z",
 			"to": "2026-09-10T08:08:28.000Z",
@@ -815,6 +806,15 @@
 			"subtracted": 14,
 			"outside": 284,
 			"total": 292
+		},
+		{
+			"from": "2026-12-09T16:42:44.000Z",
+			"to": "2026-12-10T18:09:46.000Z",
+			"site": 28,
+			"githubDelta": 480,
+			"subtracted": 35,
+			"outside": 445,
+			"total": 473
 		}
 	]
 }
