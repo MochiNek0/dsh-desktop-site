@@ -220,7 +220,7 @@ const zh: Dict = {
   // 读者面前就有一台开着 dsh desktop 的电脑，不再从头解释这个产品是什么。
   "go.title": "dsh desktop 手机连接门户：扫码轻松连接 Windows、macOS 与 Linux 电脑",
   "go.desc":
-    "扫描 dsh desktop 电脑上的「手机连接」二维码，用手机浏览器打开连接门户，无需安装额外应用，即可进入电脑上运行的 dsh。支持局域网、Tailscale 与 Cloudflare 隧道；机器清单只保存在当前浏览器中，之后打开页面即可进入，无需重复扫码，换手机或清理站点数据后才需要重新添加。",
+    "扫描 dsh desktop 电脑上的「手机连接」二维码，用手机浏览器进入 DeepSeek Harness 桌面端会话，无需安装额外应用。支持局域网、Tailscale 与 Cloudflare 隧道连接，浏览器保存的机器清单让下次打开页面即可进入，无需重复扫码；换手机或清理站点数据后才需重新添加。",
 
   "go.heading": "连接我的电脑",
   "go.sub": "扫一下电脑上「手机连接」卡片里的二维码。之后每次从这一页点进去就行，不用再扫。",
@@ -489,9 +489,9 @@ const en: Dict = {
   "docs.title": "Docs",
   // Only for <title> and og:title: keep it descriptive while staying near the
   // 50–60 characters typically displayed in search results.
-  "docs.headTitle": "dsh desktop Docs: Setup, Phone Access & Shortcuts Guide",
+  "docs.headTitle": "dsh desktop Docs: Windows, macOS & Linux Setup Guide",
   "docs.desc":
-    "dsh desktop docs for Windows, macOS and Linux: installation, phone access, Quick Ask shortcuts, workspaces, plugins, Safe Mode, FAQ & official app comparisons.",
+    "dsh desktop docs for Windows, macOS and Linux: installation, phone access, Quick Ask shortcuts, workspaces, plugin management, Safe Mode, FAQ and comparisons.",
   "docs.copy": "Copy",
   "docs.copied": "Copied",
   "docs.copyFail": "Failed",

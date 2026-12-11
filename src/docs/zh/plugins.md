@@ -1,7 +1,7 @@
 ---
 title: 插件
 headTitle: DeepSeek Harness 桌面端插件安装、更新、管理与安全模式完整指南
-description: dsh desktop 的插件安装与管理指引：从 DSH Market 插件市场一键安装，或用本地文件夹、.tgz 压缩包、npm 包名与 GitHub 仓库地址安装；了解更新检测与角标提示，插件崩溃时如何用安全模式不加载插件启动并排查，独立环境变量终端，以及 GitHub 插件被 pnpm 拦截构建脚本时如何放行。
+description: DeepSeek Harness 桌面端（dsh desktop）插件安装与管理完整指南：从 DSH Market 一键安装，或使用本地文件夹、.tgz、npm 包名与 GitHub 仓库添加插件；了解自动更新与角标提醒、插件崩溃时的安全模式排障，以及 pnpm 构建脚本放行方法和独立环境变量终端。
 order: 4
 ---
 

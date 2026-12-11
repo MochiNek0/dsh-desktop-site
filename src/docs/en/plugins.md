@@ -1,6 +1,6 @@
 ---
 title: Plugins
-headTitle: DeepSeek Harness plugins & Safe Mode
+headTitle: "DeepSeek Harness Desktop Plugins: Setup Guide"
 description: How plugins work in dsh desktop, from one-click install in the online marketplace to local folders and .tgz archives, update badges, and Safe Mode for ruling out a plugin that is misbehaving.
 order: 4
 ---

@@ -1,7 +1,7 @@
 ---
 title: Installation
 headTitle: "Install dsh desktop on Windows, macOS & Linux: Setup Guide"
-description: Install dsh desktop on Windows, macOS and Linux with setup guidance, automatic runtime detection, WebView2 help, and fixes for npm stalls or antivirus blocks.
+description: "Install dsh desktop on Windows, macOS & Linux: WebView2 and runtime setup, AppImage and .deb packages, npm mirrors, and fixes for install or antivirus issues."
 order: 1
 ---
 
