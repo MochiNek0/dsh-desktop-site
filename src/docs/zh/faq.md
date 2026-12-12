@@ -27,7 +27,7 @@ order: 5
 
 ## 如何通过链接或脚本直接打开某个工作区？
 
-应用注册了自定义协议链接 `dsh-desktop://open?path=<绝对路径>`。在浏览器地址栏、网页超链接或任何自动化脚本中调用该链接，桌面端便会自动启动并载入对应的工作区目录。
+应用注册了自定义协议链接 `dsh-desktop://open?path=<绝对路径>`。在浏览器地址栏、网页超链接或任何自动化脚本中调用该链接，桌面端便会自动启动并载入对应的工作区目录。Linux 上需要 `.deb` 安装 —— AppImage 不注册协议，也没有文件管理器右键入口。
 
 ## 任务执行期间电脑会进入睡眠吗？
 
@@ -39,11 +39,11 @@ order: 5
 
 ## 会和我终端里的 dsh 冲突吗？
 
-完全不会。应用采用动态空闲端口分配，可以和终端里手动运行的 dsh web 同时开着。它也不会改写系统的全局 PATH，保证环境干净独立。
+不会。应用采用动态空闲端口分配，可以和终端里手动运行的 dsh web 同时开着，也不会用自己装的 dsh 顶替你已有的环境。唯一的例外在 Windows：如果用的是应用自带的 Node，它会把 `dsh` 和 `pnpm` 两个入口加到用户 PATH，方便在终端里直接用，卸载时移除。
 
 ## 会话记录和配置存在哪里？支持哪些环境变量？
 
-与 CLI 全局共享，严格保存在 `$DSH_HOME`（默认 `~/.dsh`）。支持 `DSH_BIN` 指定 dsh 可执行文件的绝对路径（优先级最高且跳过 Node 版本检查），支持 `DSH_HOME` 自定义数据与配置目录。
+会话、凭证与 dsh 配置和 CLI 全局共享，存放在 `$DSH_HOME`（默认 `~/.dsh`），本应用跑的是其中的 `profiles/web`。桌面端自己的偏好（通知、快捷键、窗口位置等）放在系统应用数据目录的 `desktop.json`，不进 `$DSH_HOME`。支持 `DSH_BIN` 指定 dsh 可执行文件的绝对路径（优先级最高且跳过 Node 版本检查），支持 `DSH_HOME` 自定义数据与配置目录。
 
 ## 支持自动更新吗？
 
@@ -55,4 +55,4 @@ Windows（`.exe`）、macOS（`.dmg` 通用二进制，支持 Apple Silicon 与 
 
 ## 有交流群或反馈渠道吗？
 
-欢迎加入 QQ 交流群：1125671315，与大家探讨使用心得、反馈 Bug 与功能建议；也可随时在 [GitHub 仓库](https://github.com/MochiNek0/dsh-desktop/issues) 提交 Issue。
+欢迎加入 QQ 交流群：1125671315，与大家探讨使用心得、反馈 Bug 与功能建议；也可随时在 [GitHub 仓库](https://github.com/MochiNek0/dsh-desktop/issues) 提交 Issue。如果发现安全问题，请按 [SECURITY.md](https://github.com/MochiNek0/dsh-desktop/blob/main/SECURITY.md) 通过 GitHub 的私密漏洞报告提交，不要发公开 Issue。

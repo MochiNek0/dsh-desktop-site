@@ -27,7 +27,7 @@ Global shortcuts rely on low-level OS event hooks. Under traditional X11 session
 
 ## Can I open a workspace from links or automated scripts?
 
-Yes. The application registers the `dsh-desktop://open?path=<path>` protocol handler. Clicking such a link in your browser, notes, or external automation scripts immediately launches the app and navigates to the specified workspace folder.
+Yes. The application registers the `dsh-desktop://open?path=<path>` protocol handler. Clicking such a link in your browser, notes, or external automation scripts immediately launches the app and navigates to the specified workspace folder. On Linux this needs the `.deb` install — the AppImage registers no handler and adds no file-manager entry.
 
 ## Will the computer sleep while a long task is executing?
 
@@ -39,11 +39,11 @@ Use Safe Mode: plugins load before dsh web binds its port. If one crashes, the l
 
 ## Will it conflict with the dsh in my terminal?
 
-Not at all. It allocates dynamic loopback ports, so it can run alongside manual CLI instances without collision. It also never rewrites your global PATH.
+No. It allocates dynamic loopback ports, so it can run alongside manual CLI instances without collision, and it never replaces the dsh you already have. The one exception is Windows: when the app manages its own Node, it adds `dsh` and `pnpm` shims to your user PATH so you can use them in a terminal, and removes them on uninstall.
 
 ## Where are sessions and config stored? What env vars are supported?
 
-Data is shared with the CLI under `$DSH_HOME` (default `~/.dsh`). `DSH_BIN` points at an absolute dsh executable path (highest priority, skips the Node version check); `DSH_HOME` sets the root data and config directory.
+Sessions, credentials and dsh config are shared with the CLI and live under `$DSH_HOME` (default `~/.dsh`); this app runs the `profiles/web` profile inside it. The desktop app's own preferences (notifications, shortcuts, window placement) go in `desktop.json` in the system's app data directory, not in `$DSH_HOME`. `DSH_BIN` points at an absolute dsh executable path (highest priority, skips the Node version check); `DSH_HOME` sets the root data and config directory.
 
 ## Does it auto-update?
 
@@ -55,4 +55,4 @@ Windows (`.exe`), macOS (`.dmg` universal binary for Apple Silicon and Intel), a
 
 ## Is there a community group or feedback channel?
 
-Join the QQ group 1125671315 for discussion, bug reports and suggestions, or open an Issue on [GitHub](https://github.com/MochiNek0/dsh-desktop/issues) anytime.
+Join the QQ group 1125671315 for discussion, bug reports and suggestions, or open an Issue on [GitHub](https://github.com/MochiNek0/dsh-desktop/issues) anytime. For security issues, please use GitHub's private vulnerability reporting as described in [SECURITY.md](https://github.com/MochiNek0/dsh-desktop/blob/main/SECURITY.md) instead of a public Issue.

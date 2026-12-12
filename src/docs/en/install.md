@@ -30,7 +30,7 @@ On Debian / Ubuntu you can also install the smaller `.deb` package.
 
 ## Slow npm downloads in China
 
-The first launch pulls dsh components from npm. If that is slow, point npm at a faster domestic registry:
+If the machine has no usable Node and dsh, the first launch downloads both (Node from a Node mirror, dsh from npm, about 185 MB in total). If that is slow, point npm at a faster domestic registry:
 
 ```bash
 npm config set registry https://registry.npmmirror.com
@@ -99,9 +99,10 @@ To fix it — add the app data directory to your antivirus exclusions (allowlist
 
 ## Everyday notes
 
-- **Runtime auto-detection**: if no usable Node is found, the Runtime panel opens by itself and installs Node 24 in one click. No admin rights needed at any point. The Node and dsh it installs go into the app's own data directory — **it never writes your system PATH, and leaves every Node you already have alone**.
+- **Runtime auto-detection**: if no usable Node is found, the Runtime panel opens by itself and installs Node 24 in one click. No admin rights needed at any point. The Node and dsh it installs go into the app's own data directory — **it never replaces a Node you already have**. On Windows it adds `dsh` and `pnpm` shims to your user PATH (removed on uninstall); on macOS and Linux it leaves your shell config alone.
 - **Quick Ask & shortcuts**: hit the global shortcut (`Ctrl+Alt+Space`, macOS `Ctrl+Option+Q`) anytime to summon the lightweight Quick Ask overlay; toggle main window visibility with `Ctrl+Alt+D`.
 - **Open workspaces from context menu**: right-click any folder in Windows Explorer, macOS Finder, or Linux file managers and choose “Open with dsh” to launch straight into that workspace.
 - **Keep-awake during tasks**: while a task is running, dsh desktop prevents system sleep to avoid interrupted long turns, and releases it automatically when done (toggleable in Settings).
 - **Close to tray**: closing the window parks the app in the tray so in-flight tasks keep running. Use “Quit dsh” in the menu to exit.
+- **Verify the installer**: since v0.1.34 every release ships `SHA256SUMS.txt`. Check a manually downloaded installer against it (`sha256sum -c SHA256SUMS.txt` on macOS / Linux, or `certutil -hashfile <file> SHA256` on Windows); in-app updates are also minisign-verified and refuse to install on a mismatch.
 - **Silent update checks**: checked quietly on launch, raised only when there is one, and downloaded only with your consent.

@@ -62,16 +62,16 @@ const zh: Dict = {
     "快捷键（默认 Ctrl+Alt+Space，macOS 为 Ctrl+Option+Q）随时呼出极简提问框，无需开窗口即可派发任务、选工作区与会话；三槽位全局快捷键支持窗口显隐与剪贴板秒填。",
   "feat.3.title": "文件管理器与协议直达",
   "feat.3.body":
-    "资源管理器、访达或 Linux 文件管理器中右键「用 dsh 打开」文件夹直达工作区；支持命令行 dsh-desktop <路径> 与 dsh-desktop://open?path= 协议唤起。",
+    "资源管理器、访达或 Linux 文件管理器中右键「用 dsh 打开」文件夹直达工作区；支持 dsh-desktop://open?path= 协议唤起（Linux 需 .deb 安装），Linux 终端也可直接 dsh-desktop <路径>。",
   "feat.4.title": "托盘会话直达与防休眠",
   "feat.4.body":
     "托盘菜单置顶列出等待确认和运行中的会话一键切换；图标角标感知状态；任务运行期间自动阻止系统睡眠，避免长时间任务被休眠中断。",
   "feat.5.title": "一切皆插件，支持本地开发",
   "feat.5.body":
-    "桌面端不改 dsh 一行源码。内置插件面板、DSH Market 市场，支持文件对话框挑选本地文件夹（link 实时联动）或 .tgz 安装，带更新角标提示与安全模式。",
+    "桌面端不改 dsh 一行源码。内置插件面板（预设含 DSH Market），支持文件对话框挑选本地文件夹（link 指向原目录）或 .tgz 安装，带更新提醒与安全模式。",
   "feat.6.title": "开箱即用，与终端共享数据",
   "feat.6.body":
-    "自动检测 Node 并按需一键配置、动态端口不冲突；会话、凭证与配置严格存放在 $DSH_HOME（默认 ~/.dsh），与命令行完全共享，退出回收全部子进程。",
+    "自动检测 Node 并按需一键配置、动态端口不冲突；会话、凭证与 dsh 配置存放在 $DSH_HOME（默认 ~/.dsh），与命令行完全共享，退出回收全部子进程。",
 
   // ── 截图 ──
   "shot.heading": "界面预览",
@@ -131,7 +131,7 @@ const zh: Dict = {
   "dl.vsOfficial": "和官方桌面端的区别",
   "dl.official.title": "你也可以体验 DeepSeek Harness 官方桌面端",
   "dl.official.desc":
-    "DeepSeek 现已正式推出官方桌面客户端。如需原厂桌面体验，欢迎前往官网下载。",
+    "DeepSeek 已推出官方桌面端（目前是预览版）。如需原厂桌面体验，欢迎前往官网下载。",
   "dl.official.cta": "前往官方下载",
 
   // 与 formatCount 拼成「本站总共访问人数 3,289」。
@@ -178,7 +178,7 @@ const zh: Dict = {
   // ── 插件 ──
   "plug.heading": "一切皆插件，不用碰命令行",
   "plug.sub":
-    "桌面端不改 dsh 一行源码。内置可视化管理面板并首推 DSH Market 插件市场。",
+    "桌面端不改 dsh 一行源码。内置可视化管理面板，预设里就有 DSH Market，装上后在 dsh 里逛插件市场。",
   "plug.market.badge": "推荐生态",
   "plug.market.title": "DSH Market 插件市场",
   "plug.market.desc":
@@ -186,13 +186,13 @@ const zh: Dict = {
   "plug.market.cta": "访问 DSH Market",
   "plug.1.title": "可视化管理与本地开发",
   "plug.1.body":
-    "从预设列表或 DSH Market 一键安装，也支持从系统文件对话框挑选本地文件夹（link 实时联动）或 .tgz 压缩包，方便自己开发与调试插件。",
-  "plug.2.title": "安全模式与更新角标",
+    "从预设列表一键安装（DSH Market 本身就在预设里），也支持用系统文件对话框挑选本地文件夹（link 指向原目录，重启 dsh 即生效）或 .tgz 压缩包，方便自己开发与调试插件。",
+  "plug.2.title": "安全模式与更新提醒",
   "plug.2.body":
-    "插件若崩溃，加载页提供「不加载插件启动」安全排查；检测到已装插件有新版时，标题栏菜单和设置入口会显示更新角标提示。",
-  "plug.3.title": "独立环境变量终端",
+    "插件若崩溃，加载页提供「不加载插件启动」安全排查；检测到已装插件有新版时，标题栏菜单按钮和菜单里的「插件…」一项会显示小红点。",
+  "plug.3.title": "带 dsh 环境的终端",
   "plug.3.body":
-    "菜单 → 打开终端，启动一个已配好 dsh 环境变量的终端，不改动系统全局 PATH。",
+    "菜单 → 打开终端，会打开你的终端程序，PATH 里已经排好应用自己的 Node 与 dsh，方便调试；不改动 shell 配置与全局 PATH。",
 
   // ── CTA / 页脚 ──
   "cta.heading": "现在开始",
@@ -355,16 +355,16 @@ const en: Dict = {
     "Hit a shortcut (default Ctrl+Alt+Space, macOS Ctrl+Option+Q) anytime to summon a minimalist prompt box to dispatch tasks, pick workspaces, and switch models. Three global slots include show/hide and instant paste.",
   "feat.3.title": "Open folders from anywhere",
   "feat.3.body":
-    "Right-click any folder in Windows Explorer, macOS Finder, or Linux file managers to open it in dsh; launch from CLI via dsh-desktop <path> or web links via dsh-desktop://open?path= protocol.",
+    "Right-click any folder in Windows Explorer, macOS Finder, or Linux file managers to open it in dsh; open web links via the dsh-desktop://open?path= protocol (Linux needs the .deb), or run dsh-desktop <path> on Linux.",
   "feat.4.title": "Tray sessions & keep-awake",
   "feat.4.body":
     "Tray menu lists running and waiting sessions for instant switching; icon badges reflect state; keeps the machine awake while tasks execute to prevent long runs from sleeping.",
   "feat.5.title": "Everything is a plugin & local dev",
   "feat.5.body":
-    "dsh source is never modified. Built-in panel and DSH Market, plus system file picker to install local folders (link mode for live hacking) or .tgz archives, with update badges and Safe Mode.",
+    "dsh source is never modified. Built-in panel with DSH Market among the presets, plus a system file picker for local folders (link mode) or .tgz archives, with update notices and Safe Mode.",
   "feat.6.title": "Zero setup, shared CLI data",
   "feat.6.body":
-    "Detects Node and dsh on demand with no admin rights. Sessions, credentials and settings live in $DSH_HOME (default ~/.dsh), completely shared with the terminal CLI.",
+    "Detects Node and dsh on demand with no admin rights. Sessions, credentials and dsh settings live in $DSH_HOME (default ~/.dsh), shared with the terminal CLI.",
 
   "shot.heading": "A look inside",
   "shot.sub": "The full dsh web experience in a native window.",
@@ -421,7 +421,7 @@ const en: Dict = {
   "dl.vsOfficial": "vs the official app",
   "dl.official.title": "Also try the official DeepSeek Harness desktop app",
   "dl.official.desc":
-    "DeepSeek has officially launched its desktop client. If you prefer the official edition, you can download it directly from the official website.",
+    "DeepSeek has released its official desktop app (currently in preview). If you prefer the official edition, you can download it from the official website.",
   "dl.official.cta": "Get Official Desktop",
 
   "visitors.label": "visitors so far",
@@ -464,7 +464,7 @@ const en: Dict = {
 
   "plug.heading": "Plugins, without the command line",
   "plug.sub":
-    "Not a single line of dsh code modified. Built-in visual panel and featured DSH Market.",
+    "Not a single line of dsh code modified. Built-in visual panel, with DSH Market among the presets — install it and browse the marketplace inside dsh.",
   "plug.market.badge": "Recommended",
   "plug.market.title": "DSH Market Marketplace",
   "plug.market.desc":
@@ -472,13 +472,13 @@ const en: Dict = {
   "plug.market.cta": "Visit DSH Market",
   "plug.1.title": "Visual management & local dev",
   "plug.1.body":
-    "Install directly from curated presets or DSH Market, or use the native folder / .tgz file picker to install local plugins (link mode for live development).",
-  "plug.2.title": "Safe Mode & update badges",
+    "Install from curated presets (DSH Market is one of them), or use the native folder / .tgz file picker to install local plugins (link mode points at your folder and takes effect after a dsh restart).",
+  "plug.2.title": "Safe Mode & update notices",
   "plug.2.body":
-    "If a crashing plugin blocks startup, Start without plugins temporarily unmounts user plugins; update badges appear on the titlebar and settings when updates are available.",
-  "plug.3.title": "Isolated env terminal",
+    "If a crashing plugin blocks startup, Start without plugins temporarily unmounts user plugins; when updates are available, a red dot appears on the titlebar menu button and the Plugins row.",
+  "plug.3.title": "Terminal with dsh on PATH",
   "plug.3.body":
-    "Menu → Open Terminal launches a shell with dsh env vars already configured, leaving your global PATH untouched.",
+    "Menu → Open Terminal opens your terminal app with the app's own Node and dsh first on PATH — handy for debugging, and it leaves your shell config and global PATH alone.",
 
   "cta.heading": "Get started",
   "cta.sub": "Download the installer, double-click, and it handles the rest.",

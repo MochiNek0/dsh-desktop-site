@@ -53,15 +53,15 @@ dsh desktop 是 DeepSeek Harness（dsh web）的第三方开源桌面客户端�
 - Phone connection: scan a QR code on the desktop, then approve the device on the computer. Three channels: LAN (same Wi-Fi, no third-party server), Tailscale (works away from home), Cloudflare tunnel (HTTPS, closes after 30 idle minutes). No phone app needed; it runs in the phone's browser.
 - Starts \`dsh web\` in the background on a free loopback port; no terminal, no port management, no admin rights. Installs Node and dsh on demand if missing.
 - Quick Ask & shortcuts: press a global shortcut (default Ctrl+Alt+Space, macOS Ctrl+Option+Q) anytime to summon a minimalist prompt box to dispatch tasks, choose workspaces, and switch models. Multi-slot global shortcuts support window toggle (Ctrl+Alt+D) and instant clipboard pasting into the active session.
-- System workspace integration: right-click any folder in Windows Explorer, macOS Finder, or Linux file managers to open it in dsh; launch from CLI via \`dsh-desktop <path>\` or web links via \`dsh-desktop://open?path=\` protocol.
+- System workspace integration: right-click any folder in Windows Explorer, macOS Finder, or Linux file managers to open it in dsh (on Linux this needs the .deb; the AppImage registers no handler). Web links use the \`dsh-desktop://open?path=\` protocol; on Linux the \`dsh-desktop <path>\` command is also on PATH.
 - Tray session management & keep-awake: tray menu lists running and waiting sessions for instant switching with status dot badges; automatically keeps the machine awake while tasks execute to prevent long runs from sleeping.
-- Shares sessions, credentials and config with the dsh CLI in \`$DSH_HOME\` (default \`~/.dsh\`).
+- Shares sessions, credentials and dsh config with the CLI in \`$DSH_HOME\` (default \`~/.dsh\`); its own preferences live in \`desktop.json\` in the app data directory.
 - Does not modify dsh source. Desktop features ship as plugins; includes a plugin panel supporting DSH Market and native file pickers for local folder (link mode) or .tgz archives. Safe Mode starts without user plugins when a plugin breaks startup.
 - License: ${LICENSE.spdx}. Free.
 
 ## How it differs from the official DeepSeek Harness desktop app
 
-DeepSeek also ships an official desktop app (${OFFICIAL_DESKTOP_URL}). dsh desktop is a separate, community-made client. Its distinguishing points are the few-MB installer, connecting a phone to the dsh running on the computer, the Quick Ask overlay with global shortcuts, opening workspaces from file manager context menus, and sleep prevention during active runs.
+DeepSeek also ships an official desktop app (${OFFICIAL_DESKTOP_URL}). dsh desktop is a separate, community-made client. Its distinguishing points are the few-MB installer, the Quick Ask overlay with global shortcuts, opening workspaces from file manager context menus, sleep prevention during active runs, and importing settings from the official desktop app. Phone access is no longer exclusive: since dsh 0.3, dsh web ships its own web remote connection (QR code, login links, device pairing); dsh desktop adds three channels (LAN, Tailscale, Cloudflare), a connection portal and device management.
 
 ## Docs (English)
 
