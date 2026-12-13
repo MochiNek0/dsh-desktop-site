@@ -1,58 +1,58 @@
 {
-	"version": "0.1.34",
-	"tag": "v0.1.34",
+	"version": "0.1.35",
+	"tag": "v0.1.35",
 	"preview": null,
-	"publishedAt": "2026-11-22T14:36:41Z",
+	"publishedAt": "2026-12-13T13:00:18Z",
 	"license": {
 		"spdx": "MIT",
-		"tag": "v0.1.34"
+		"tag": "v0.1.35"
 	},
-	"totalDownloads": 30688,
+	"totalDownloads": 30944,
 	"assets": {
-		"dsh-desktop_0.1.34_amd64.AppImage": {
-			"size": 83053048,
-			"downloads": 96
+		"dsh-desktop_0.1.35_amd64.AppImage": {
+			"size": 83163640,
+			"downloads": 0
 		},
-		"dsh-desktop_0.1.34_amd64.AppImage.sig": {
+		"dsh-desktop_0.1.35_amd64.AppImage.sig": {
 			"size": 424,
-			"downloads": 7
+			"downloads": 0
 		},
-		"dsh-desktop_0.1.34_amd64.deb": {
-			"size": 4613760,
-			"downloads": 74
+		"dsh-desktop_0.1.35_amd64.deb": {
+			"size": 4735282,
+			"downloads": 0
 		},
-		"dsh-desktop_0.1.34_amd64.deb.sig": {
+		"dsh-desktop_0.1.35_amd64.deb.sig": {
 			"size": 420,
-			"downloads": 7
+			"downloads": 0
 		},
-		"dsh-desktop_0.1.34_universal.dmg": {
-			"size": 7029832,
-			"downloads": 68
+		"dsh-desktop_0.1.35_universal.dmg": {
+			"size": 7255548,
+			"downloads": 0
 		},
-		"dsh-desktop_0.1.34_x64-setup.exe": {
-			"size": 2812126,
-			"downloads": 545
+		"dsh-desktop_0.1.35_x64-setup.exe": {
+			"size": 2900778,
+			"downloads": 0
 		},
-		"dsh-desktop_0.1.34_x64-setup.exe.sig": {
+		"dsh-desktop_0.1.35_x64-setup.exe.sig": {
 			"size": 424,
-			"downloads": 7
+			"downloads": 0
 		},
 		"dsh-desktop_universal.app.tar.gz": {
-			"size": 7117615,
-			"downloads": 20
+			"size": 7351630,
+			"downloads": 0
 		},
 		"dsh-desktop_universal.app.tar.gz.sig": {
 			"size": 412,
-			"downloads": 3281
+			"downloads": 0
 		},
 		"latest.json": {
-			"size": 6388,
-			"downloads": 2562
+			"size": 6486,
+			"downloads": 0
 		},
 		"SHA256SUMS.txt": {
 			"size": 492,
-			"downloads": 24
+			"downloads": 0
 		}
 	},
-	"fetchedAt": "2026-12-12T15:59:31.169Z"
+	"fetchedAt": "2026-12-13T13:00:46.901Z"
 }
