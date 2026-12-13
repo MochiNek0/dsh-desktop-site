@@ -1,7 +1,7 @@
 ---
 title: FAQ
 headTitle: DeepSeek Harness desktop client FAQ
-description: Where dsh desktop comes from, how it relates to the official DeepSeek app, what runtime it needs, how shortcuts and workspaces behave, system compatibility, and where to get help when something goes wrong.
+description: Where dsh desktop comes from, how it relates to the official DeepSeek app, what runtime it needs, how shortcuts and workspaces behave, system compatibility, how AI repair helps when startup fails, and where to get help when something goes wrong.
 order: 5
 ---
 
@@ -36,6 +36,10 @@ No. dsh desktop includes automatic Keep-Awake protection: whenever a turn is run
 ## What if a broken plugin crashes the app on launch?
 
 Use Safe Mode: plugins load before dsh web binds its port. If one crashes, the loading page offers “Start without plugins” to set user plugins aside, launch cleanly, and let you uninstall the culprit from the panel. See [Plugins](../plugins/).
+
+## What if it fails to start and the logs make no sense?
+
+The error page carries an “AI repair (Beta)” card: it hands a cleaned-up diagnostic report to your configured model (or another one you pick on the card) and asks it to explain what broke and how to fix it. Files are only changed after you confirm, each change is backed up first and can be undone, and secrets such as API keys and tokens are stripped from the report before it is sent. See the “AI repair (Beta)” section in [Plugins](../plugins/).
 
 ## Will it conflict with the dsh in my terminal?
 

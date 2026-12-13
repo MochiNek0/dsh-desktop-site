@@ -107,10 +107,14 @@
         { icon: "bolt", title: "feat.1.title", body: "feat.1.body" },
         { icon: "chat", title: "feat.2.title", body: "feat.2.body" },
         { icon: "external", title: "feat.3.title", body: "feat.3.body" },
-        { icon: "bell", title: "feat.4.title", body: "feat.4.body" },
-        { icon: "puzzle", title: "feat.5.title", body: "feat.5.body" },
-        { icon: "layers", title: "feat.6.title", body: "feat.6.body" },
+        { icon: "wrench", title: "feat.4.title", body: "feat.4.body", badge: "feat.badge.beta" },
     ];
+
+    // 网格 sm 两列、lg 一行四张，靠 gap-px + bg-line 画分隔线：
+    // sm 下张数为奇数时最后一行会露出灰底，所以让最后一张横跨两列。
+    // 卡片数改成 4 以外时，记得同步 lg:grid-cols-4。
+    const featSpan = (i: number) =>
+        i === features.length - 1 && features.length % 2 === 1 ? "sm:col-span-2 lg:col-span-1" : "";
 
     const channels = [
         { icon: "wifi", title: "phone.lan", body: "phone.lanBody" },
@@ -481,18 +485,30 @@
         </div>
 
         <div
-            class="grid gap-px overflow-clip rounded-3xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-3"
+            class="grid gap-px overflow-clip rounded-3xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-4"
         >
             {#each features as f, i (f.title)}
-                <div class="bg-white p-xl sm:p-2xl">
+                <!-- 一行四张时卡片偏窄，加大上下留白和图标到标题的距离，读起来像竖卡而不是横幅；
+                     文字从顶部排，保证四张卡的标题在同一条线上 -->
+                <div class="bg-white p-xl sm:p-2xl lg:py-3xl {featSpan(i)}">
                     <div
                         data-reveal
-                        style="--i: {i % 3}"
-                        class="flex flex-col gap-lg"
+                        style="--i: {i}"
+                        class="flex flex-col gap-2xl lg:gap-4xl"
                     >
-                        <Icon name={f.icon} size={22} cls="text-brand-600" />
+                        <span class="grid size-11 place-items-center rounded-xl bg-brand-50 text-brand-600 ring-1 ring-brand-100">
+                            <Icon name={f.icon} size={22} />
+                        </span>
                         <div class="stack-tight">
-                            <h3 class="font-semibold text-slate-900">{t(f.title)}</h3>
+                            <h3 class="flex flex-wrap items-center gap-xs text-lg font-semibold tracking-tight text-slate-900">
+                                {t(f.title)}
+                                {#if f.badge}
+                                    <span
+                                        class="rounded-full bg-brand-50 px-2 py-0.5 text-xs font-semibold text-brand-700 ring-1 ring-brand-100"
+                                        >{t(f.badge)}</span
+                                    >
+                                {/if}
+                            </h3>
                             <p class="text-sm/relaxed text-pretty text-slate-500">
                                 {t(f.body, SIZE_VARS)}
                             </p>
@@ -566,7 +582,7 @@
         <div class="grid gap-3xl lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-5xl">
             <ul class="flex flex-col divide-y divide-line border-y border-line">
                 {#each plugins as p, i (p.title)}
-                    <li data-reveal style="--i: {i}" class="flex gap-md py-xl">
+                    <li data-reveal style="--i: {i}" class="flex gap-md py-xl lg:flex-1">
                         <Icon name={p.icon} size={20} cls="mt-0.5 shrink-0 text-brand-600" />
                         <div class="stack-tight">
                             <h3 class="font-semibold text-slate-900">{t(p.title)}</h3>
@@ -582,13 +598,46 @@
                 href={MARKET_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                class="group flex flex-col justify-between gap-4xl rounded-3xl bg-ink-900 p-2xl text-white transition-colors hover:bg-ink-800 sm:p-3xl"
+                class="group flex flex-col justify-between gap-2xl rounded-3xl bg-ink-900 p-2xl text-white transition-colors hover:bg-ink-800 sm:p-3xl"
             >
                 <span
                     class="inline-flex w-fit items-center gap-2xs rounded-full bg-white/10 px-2.5 py-1 text-xs font-semibold text-white/80"
                 >
                     <Icon name="store" size={13} />
                     {t("plug.market.badge")}
+                </span>
+                <!-- 插件面板示意：三行对应三种安装来源（预设里的 DSH Market / 本地文件夹 link / .tgz），
+                     纯装饰，不写虚构的插件名 -->
+                <span
+                    aria-hidden="true"
+                    class="flex flex-col divide-y divide-white/10 rounded-2xl bg-white/5 px-lg ring-1 ring-white/10"
+                >
+                    <span class="flex items-center gap-md py-sm">
+                        <span class="grid size-8 shrink-0 place-items-center rounded-lg bg-brand-500/20 text-brand-300">
+                            <Icon name="store" size={16} />
+                        </span>
+                        <span class="flex-1 text-sm font-semibold">DSH Market</span>
+                        <span class="inline-flex shrink-0 items-center gap-2xs text-xs font-semibold whitespace-nowrap text-emerald-300">
+                            <Icon name="check" size={13} />
+                            {t("plug.mock.installed")}
+                        </span>
+                    </span>
+                    {#each [{ icon: "puzzle", tag: "link" }, { icon: "download", tag: ".tgz" }] as row (row.tag)}
+                        <span class="flex items-center gap-md py-sm">
+                            <span class="grid size-8 shrink-0 place-items-center rounded-lg bg-white/10 text-white/60">
+                                <Icon name={row.icon} size={16} />
+                            </span>
+                            <span class="flex min-w-0 flex-1 items-center gap-xs">
+                                <span class="h-2 w-24 min-w-0 shrink rounded-full bg-white/15"></span>
+                                <span class="shrink-0 rounded bg-white/10 px-1.5 py-0.5 font-mono text-[11px] text-white/60">
+                                    {row.tag}
+                                </span>
+                            </span>
+                            <span class="shrink-0 rounded-full px-2.5 py-0.5 text-xs font-semibold whitespace-nowrap text-white/70 ring-1 ring-white/20">
+                                {t("plug.mock.install")}
+                            </span>
+                        </span>
+                    {/each}
                 </span>
                 <span class="flex flex-col gap-sm">
                     <span class="text-2xl font-semibold tracking-tight">{t("plug.market.title")}</span>

@@ -1,7 +1,7 @@
 ---
 title: Plugins
 headTitle: "DeepSeek Harness Desktop Plugins: Setup Guide"
-description: How plugins work in dsh desktop, from one-click presets (including DSH Market) to local folders and .tgz archives, update notices, and Safe Mode for ruling out a plugin that is misbehaving.
+description: How plugins work in dsh desktop, from one-click presets (including DSH Market) to local folders and .tgz archives, update notices, Safe Mode for ruling out a plugin that is misbehaving, and AI repair (Beta) for a failed start.
 order: 4
 ---
 
@@ -22,6 +22,15 @@ The app checks for plugin updates in the background on launch and when visiting 
 ## Safe Mode
 
 Plugins load before dsh web binds its port. If one crashes and the app stalls on the loading page, the loading page offers “Start without plugins”: user plugins are set aside, the app starts cleanly, and you can uninstall the culprit from the panel. “Reload plugins” in the menu puts the rest back.
+
+## AI repair (Beta)
+
+Startup trouble is not always a plugin, and you no longer have to read the logs yourself. The error page carries an “AI repair (Beta)” card: click it and a diagnostic report goes to your configured model (or another one you choose on the card), which explains what is likely broken and how to fix it.
+
+- **It appears only on the error page and runs only when you click it.** It never runs in the background or uploads anything from a clean start.
+- **The report is cleaned first.** Known secrets such as API keys and tokens are stripped before it is sent.
+- **Every file change is announced and can be undone.** By default it only diagnoses and suggests; asking it to actually edit files prompts once more, backs each file up beforehand, and can be rolled back.
+- It is a Beta feature, and the model's advice is not always right — read what it is about to do before confirming anything that deletes files or edits config.
 
 ## Terminal with dsh on PATH
 

@@ -1,7 +1,7 @@
 ---
 title: Installation
 headTitle: "Install dsh desktop on Windows, macOS & Linux: Setup Guide"
-description: "Install dsh desktop on Windows, macOS & Linux: WebView2 and runtime setup, AppImage and .deb packages, npm mirrors, and fixes for install or antivirus issues."
+description: "Install dsh desktop on Windows, macOS & Linux: WebView2 and runtime setup, AppImage and .deb packages, npm mirrors, fixes for install or antivirus issues, and AI repair when startup fails."
 order: 1
 ---
 
@@ -105,4 +105,5 @@ To fix it — add the app data directory to your antivirus exclusions (allowlist
 - **Keep-awake during tasks**: while a task is running, dsh desktop prevents system sleep to avoid interrupted long turns, and releases it automatically when done (toggleable in Settings).
 - **Close to tray**: closing the window parks the app in the tray so in-flight tasks keep running. Use “Quit dsh” in the menu to exit.
 - **Verify the installer**: since v0.1.34 every release ships `SHA256SUMS.txt`. Check a manually downloaded installer against it (`sha256sum -c SHA256SUMS.txt` on macOS / Linux, or `certutil -hashfile <file> SHA256` on Windows); in-app updates are also minisign-verified and refuse to install on a mismatch.
+- **AI repair (Beta) when startup fails**: if dsh will not start, the “AI repair (Beta)” card on the error page has your configured model analyse a diagnostic report and explain the cause and the fix. It runs only when you click it, strips secrets from the report before sending, and backs up every file change so it can be undone. See [Plugins](../plugins/).
 - **Silent update checks**: checked quietly on launch, raised only when there is one, and downloaded only with your consent.

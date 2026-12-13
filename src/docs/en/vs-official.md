@@ -1,7 +1,7 @@
 ---
 title: dsh desktop vs the official app
 headTitle: dsh desktop vs the official DeepSeek Harness app
-description: How dsh desktop differs from the official DeepSeek Harness desktop app across supported platforms, installer size, shortcuts, phone access, importing settings and license, and which one to pick for your situation.
+description: How dsh desktop differs from the official DeepSeek Harness desktop app across supported platforms, installer size, shortcuts, phone access, importing settings, AI repair and license, and which one to pick for your situation.
 order: 6
 ---
 
@@ -26,6 +26,7 @@ The official-app column is taken from the [DeepSeek Harness website](https://www
 | Keep-awake during runs | Yes (prevents sleep during active turns) | Not listed on the website |
 | Tray session management | Yes (lists active/waiting sessions, icon status badges) | Not listed on the website |
 | Plugins | Yes, plus a desktop panel (DSH Market among the presets), local-folder link and .tgz installs | Yes |
+| AI repair (Beta) | Yes (the model you configured diagnoses a failed start; report is scrubbed first, every change backed up and undoable) | Not listed on the website |
 | License | MIT (since v0.1.34) | MIT |
 
 ## How dsh desktop works
@@ -50,6 +51,7 @@ The following are what dsh desktop adds on top of the native window. Opening dsh
 - Keep-awake during runs
 - A terminal with dsh on PATH
 - Importing settings from the official desktop app
+- AI repair (Beta): a failed start is diagnosed with your configured model — runs only when you click it, scrubs the report first, and backs up every change
 
 Phone access needs its own sentence: since dsh 0.3, dsh web itself has a web remote connection (QR code, login link, device pairing), so connecting a phone is no longer exclusive to the desktop app. On top of that, dsh desktop offers three channels (LAN, Tailscale, Cloudflare), a connection portal, and pairing-code and device management.
 

@@ -57,11 +57,12 @@ dsh desktop 是 DeepSeek Harness（dsh web）的第三方开源桌面客户端�
 - Tray session management & keep-awake: tray menu lists running and waiting sessions for instant switching with status dot badges; automatically keeps the machine awake while tasks execute to prevent long runs from sleeping.
 - Shares sessions, credentials and dsh config with the CLI in \`$DSH_HOME\` (default \`~/.dsh\`); its own preferences live in \`desktop.json\` in the app data directory.
 - Does not modify dsh source. Desktop features ship as plugins; includes a plugin panel supporting DSH Market and native file pickers for local folder (link mode) or .tgz archives. Safe Mode starts without user plugins when a plugin breaks startup.
+- AI repair (Beta): when dsh fails to start, the error page can send a cleaned-up diagnostic report to your configured model (or another one you pick there) for a likely cause and fix. It runs only when clicked, strips known secrets such as API keys and tokens before sending, and backs up every file change so it can be undone.
 - License: ${LICENSE.spdx}. Free.
 
 ## How it differs from the official DeepSeek Harness desktop app
 
-DeepSeek also ships an official desktop app (${OFFICIAL_DESKTOP_URL}). dsh desktop is a separate, community-made client. Its distinguishing points are the few-MB installer, the Quick Ask overlay with global shortcuts, opening workspaces from file manager context menus, sleep prevention during active runs, and importing settings from the official desktop app. Phone access is no longer exclusive: since dsh 0.3, dsh web ships its own web remote connection (QR code, login links, device pairing); dsh desktop adds three channels (LAN, Tailscale, Cloudflare), a connection portal and device management.
+DeepSeek also ships an official desktop app (${OFFICIAL_DESKTOP_URL}). dsh desktop is a separate, community-made client. Its distinguishing points are the few-MB installer, the Quick Ask overlay with global shortcuts, opening workspaces from file manager context menus, sleep prevention during active runs, importing settings from the official desktop app, and AI repair (Beta) for a failed start. Phone access is no longer exclusive: since dsh 0.3, dsh web ships its own web remote connection (QR code, login links, device pairing); dsh desktop adds three channels (LAN, Tailscale, Cloudflare), a connection portal and device management.
 
 ## Docs (English)
 

@@ -52,26 +52,22 @@ const zh: Dict = {
   "feat.heading": "为什么用桌面版",
   "feat.sub": "还是同一个 dsh，只是不用再开终端、记端口，还多了全局快捷键与工作区集成。",
 
-  "feat.1.title": "安装包只有几 MB",
-  // {win} / {mac} / {deb} 由 releases.ts 的 SIZE_VARS 在构建期填入真实体积，
+  // 只放 4 张：插件有自己的区块，快捷键/协议/路径等细节交给文档。
+  "feat.1.title": "几 MB，装上就能用",
+  // {win} 由 releases.ts 的 SIZE_VARS 在构建期填入真实体积，
   // 和首屏统计卡同源，发版不用再手改。FAQ 标题里的「2.7 MB 起」仍是手填的。
   "feat.1.body":
-    "Tauri v2 + 系统 WebView，不打包浏览器内核。安装包 Windows 仅 {win}，macOS {mac}，Debian {deb}。",
-  "feat.2.title": "快速提问与全局快捷键",
+    "Tauri + 系统 WebView，Windows 安装包仅 {win}。自动配好 Node 与端口；会话、凭证和配置与命令行共用 ~/.dsh。",
+  "feat.2.title": "随叫随到的快速提问",
   "feat.2.body":
-    "快捷键（默认 Ctrl+Alt+Space，macOS 为 Ctrl+Option+Q）随时呼出极简提问框，无需开窗口即可派发任务、选工作区与会话；三槽位全局快捷键支持窗口显隐与剪贴板秒填。",
-  "feat.3.title": "文件管理器与协议直达",
+    "一个全局快捷键呼出提问框，不开主窗口也能派发任务、切换工作区和会话。",
+  "feat.3.title": "融入系统",
   "feat.3.body":
-    "资源管理器、访达或 Linux 文件管理器中右键「用 dsh 打开」文件夹直达工作区；支持 dsh-desktop://open?path= 协议唤起（Linux 需 .deb 安装），Linux 终端也可直接 dsh-desktop <路径>。",
-  "feat.4.title": "托盘会话直达与防休眠",
+    "右键文件夹「用 dsh 打开」直达工作区；托盘列出运行中与待确认的会话，任务运行时自动防休眠。",
+  "feat.4.title": "AI 修复",
+  "feat.badge.beta": "Beta",
   "feat.4.body":
-    "托盘菜单置顶列出等待确认和运行中的会话一键切换；图标角标感知状态；任务运行期间自动阻止系统睡眠，避免长时间任务被休眠中断。",
-  "feat.5.title": "一切皆插件，支持本地开发",
-  "feat.5.body":
-    "桌面端不改 dsh 一行源码。内置插件面板（预设含 DSH Market），支持文件对话框挑选本地文件夹（link 指向原目录）或 .tgz 安装，带更新提醒与安全模式。",
-  "feat.6.title": "开箱即用，与终端共享数据",
-  "feat.6.body":
-    "自动检测 Node 并按需一键配置、动态端口不冲突；会话、凭证与 dsh 配置存放在 $DSH_HOME（默认 ~/.dsh），与命令行完全共享，退出回收全部子进程。",
+    "启动失败时，把去掉密钥的诊断报告交给你配置的模型，找出原因与修法；同意后才改文件，每步先备份、可撤销。",
 
   // ── 截图 ──
   "shot.heading": "界面预览",
@@ -184,6 +180,8 @@ const zh: Dict = {
   "plug.market.desc":
     "dsh 里的可视化插件市场，浏览、搜索并一键安装社区精选插件（dshmarket.com）。",
   "plug.market.cta": "访问 DSH Market",
+  "plug.mock.installed": "已安装",
+  "plug.mock.install": "安装",
   "plug.1.title": "可视化管理与本地开发",
   "plug.1.body":
     "从预设列表一键安装（DSH Market 本身就在预设里），也支持用系统文件对话框挑选本地文件夹（link 指向原目录，重启 dsh 即生效）或 .tgz 压缩包，方便自己开发与调试插件。",
@@ -347,24 +345,19 @@ const en: Dict = {
   "feat.sub":
     "The same dsh, without opening a terminal or keeping track of ports, plus global shortcuts and workspace integration.",
 
-  "feat.1.title": "A few-MB installer",
+  "feat.1.title": "A few MB, ready to go",
   "feat.1.body":
-    "Tauri v2 on the system WebView with no bundled browser engine. Installers are {win} on Windows, {mac} on macOS, and {deb} on Debian.",
-  "feat.2.title": "Quick Ask & global shortcuts",
+    "Tauri on the system WebView — just {win} on Windows. Node and ports are set up for you; sessions, credentials and settings are shared with the CLI in ~/.dsh.",
+  "feat.2.title": "Quick Ask, anywhere",
   "feat.2.body":
-    "Hit a shortcut (default Ctrl+Alt+Space, macOS Ctrl+Option+Q) anytime to summon a minimalist prompt box to dispatch tasks, pick workspaces, and switch models. Three global slots include show/hide and instant paste.",
-  "feat.3.title": "Open folders from anywhere",
+    "One global shortcut opens a prompt box to dispatch tasks and switch workspaces or sessions, no main window needed.",
+  "feat.3.title": "Fits into your desktop",
   "feat.3.body":
-    "Right-click any folder in Windows Explorer, macOS Finder, or Linux file managers to open it in dsh; open web links via the dsh-desktop://open?path= protocol (Linux needs the .deb), or run dsh-desktop <path> on Linux.",
-  "feat.4.title": "Tray sessions & keep-awake",
+    "Right-click a folder to open it in dsh. The tray lists running and waiting sessions, and keeps the machine awake while tasks run.",
+  "feat.4.title": "AI repair",
+  "feat.badge.beta": "Beta",
   "feat.4.body":
-    "Tray menu lists running and waiting sessions for instant switching; icon badges reflect state; keeps the machine awake while tasks execute to prevent long runs from sleeping.",
-  "feat.5.title": "Everything is a plugin & local dev",
-  "feat.5.body":
-    "dsh source is never modified. Built-in panel with DSH Market among the presets, plus a system file picker for local folders (link mode) or .tgz archives, with update notices and Safe Mode.",
-  "feat.6.title": "Zero setup, shared CLI data",
-  "feat.6.body":
-    "Detects Node and dsh on demand with no admin rights. Sessions, credentials and dsh settings live in $DSH_HOME (default ~/.dsh), shared with the terminal CLI.",
+    "When startup fails, a diagnostic report with secrets stripped goes to your configured model for the cause and the fix. Files change only once you agree, each change backed up and undoable.",
 
   "shot.heading": "A look inside",
   "shot.sub": "The full dsh web experience in a native window.",
@@ -470,6 +463,8 @@ const en: Dict = {
   "plug.market.desc":
     "The visual plugin marketplace inside dsh — browse, search, and install community plugins in one click (dshmarket.com).",
   "plug.market.cta": "Visit DSH Market",
+  "plug.mock.installed": "Installed",
+  "plug.mock.install": "Install",
   "plug.1.title": "Visual management & local dev",
   "plug.1.body":
     "Install from curated presets (DSH Market is one of them), or use the native folder / .tgz file picker to install local plugins (link mode points at your folder and takes effect after a dsh restart).",
