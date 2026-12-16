@@ -1,7 +1,7 @@
 ---
 title: 常见问题
 headTitle: DeepSeek Harness 桌面客户端常见问题
-description: 关于 dsh desktop 的来历、与 DeepSeek 官方的关系、需要什么运行环境、快捷键与工作区、系统兼容性、启动失败时如何用 AI 修复排障，以及遇到问题去哪里反馈的常见问题解答。
+description: dsh desktop 常见问题解答：这个第三方开源客户端与 DeepSeek 官方是什么关系、是否需要先装 Node.js 和 dsh、安装包为何只有几 MB、Linux 下全局快捷键失效怎么办、任务运行时电脑会不会睡着、插件崩溃或启动失败时如何用 AI 修复排障，以及配置文件在哪、支持哪些平台、去哪反馈。
 order: 5
 ---
 

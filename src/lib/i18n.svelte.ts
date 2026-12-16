@@ -21,7 +21,7 @@ const zh: Dict = {
   // ── 站点/导航 ──
   "site.title": "dsh desktop — dsh 桌面客户端（DeepSeek Harness），手机也能远程用",
   "site.desc":
-    "dsh desktop 是 DeepSeek Harness（dsh）的开源第三方桌面客户端，支持 Windows / macOS / Linux，安装包仅几 MB。手机扫码即可远程使用电脑上的 dsh，与 CLI 共享会话和配置。",
+    "dsh desktop 是 DeepSeek Harness（dsh）的开源第三方桌面客户端，支持 Windows、macOS 与 Linux，安装包仅几 MB，自带运行环境，无需先装 Node.js。手机扫码即可远程使用电脑上的 dsh，会话与命令行完全共享，出门在外也能接着处理任务，桌面上改过的配置两端一致。",
 
   "nav.download": "下载",
   "nav.connect": "手机连接",
@@ -205,7 +205,7 @@ const zh: Dict = {
   "docs.headTitle":
     "dsh desktop 使用文档：安装、手机远程连接、快捷键与插件（Windows / macOS / Linux）",
   "docs.desc":
-    "dsh desktop 使用文档汇总：Windows / macOS / Linux 三平台的安装步骤、手机扫码远程连接电脑、全局快捷键与工作区、插件安装与安全模式、常见问题，以及和 DeepSeek Harness 官方桌面端的区别。",
+    "dsh desktop 使用文档汇总：Windows、macOS、Linux 三平台的安装步骤与国内镜像、常见报错处理，手机扫码远程连接电脑的三条通道，全局快捷键与工作区集成，插件安装、更新与安全模式，启动失败时的 AI 修复排障，常见问题，以及和 DeepSeek Harness 官方桌面端的区别。",
   "docs.copy": "复制",
   "docs.copied": "已复制",
   "docs.copyFail": "复制失败",
@@ -218,7 +218,7 @@ const zh: Dict = {
   // 读者面前就有一台开着 dsh desktop 的电脑，不再从头解释这个产品是什么。
   "go.title": "dsh desktop 手机连接门户：扫码轻松连接 Windows、macOS 与 Linux 电脑",
   "go.desc":
-    "扫描 dsh desktop 电脑上的「手机连接」二维码，用手机浏览器进入 DeepSeek Harness 桌面端会话，无需安装额外应用。支持局域网、Tailscale 与 Cloudflare 隧道连接，浏览器保存的机器清单让下次打开页面即可进入，无需重复扫码；换手机或清理站点数据后才需重新添加。",
+    "扫描 dsh desktop 电脑上「手机连接」卡片里的二维码，就能用手机浏览器进入电脑上运行的 DeepSeek Harness 会话，无需在手机安装 App。支持局域网、Tailscale 与 Cloudflare 隧道连接；机器清单只保存在当前浏览器，下次打开页面点一下即可进入，无需重复扫码，也可添加到主屏幕。",
 
   "go.heading": "连接我的电脑",
   "go.sub": "扫一下电脑上「手机连接」卡片里的二维码。之后每次从这一页点进去就行，不用再扫。",
@@ -316,7 +316,7 @@ const en: Dict = {
   "site.title":
     "dsh desktop — DeepSeek Harness desktop client with phone access",
   "site.desc":
-    "Open-source, unofficial DeepSeek Harness (dsh) desktop app for Windows, macOS and Linux. Few-MB installer; scan a QR code to use your computer's dsh from your phone.",
+    "Open-source, unofficial DeepSeek Harness (dsh) desktop app for Windows, macOS and Linux. Few-MB installer; scan a QR code to use your dsh from your phone.",
 
   "nav.download": "Download",
   "nav.connect": "Phone connection",
@@ -486,7 +486,7 @@ const en: Dict = {
   // 50–60 characters typically displayed in search results.
   "docs.headTitle": "dsh desktop Docs: Windows, macOS & Linux Setup Guide",
   "docs.desc":
-    "dsh desktop docs for Windows, macOS and Linux: installation, phone access, Quick Ask shortcuts, workspaces, plugin management, Safe Mode, FAQ and comparisons.",
+    "dsh desktop docs for Windows, macOS and Linux: install steps, QR-code phone access, Quick Ask shortcuts, workspaces, plugins, Safe Mode, FAQ and app comparison.",
   "docs.copy": "Copy",
   "docs.copied": "Copied",
   "docs.copyFail": "Failed",

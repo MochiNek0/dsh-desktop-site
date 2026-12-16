@@ -1,7 +1,7 @@
 ---
 title: 快捷操作与工作区
 headTitle: DeepSeek Harness 快速提问、全局快捷键与工作区集成指引
-description: DeepSeek Harness 桌面端（dsh desktop）快捷键与工作区完整指南：使用 Ctrl+Alt+Space（macOS 为 Ctrl+Option+Q）等全局快捷键呼出快速提问、切换工作区与模型，从文件管理器右键、命令行或自定义协议打开项目，并通过托盘管理会话、查看运行状态及设置长任务防休眠。
+description: DeepSeek Harness 桌面端（dsh desktop）快捷键与工作区指南：用 Ctrl+Alt+Space（macOS 为 Ctrl+Option+Q）等全局快捷键随时呼出快速提问浮窗，配置多槽位快捷键一键切换工作区与模型，从文件管理器右键、命令行或协议打开项目，并在托盘为长任务开启防休眠。
 order: 3
 ---
 

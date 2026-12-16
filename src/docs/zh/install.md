@@ -1,7 +1,7 @@
 ---
 title: 安装指引
 headTitle: dsh desktop 安装指引（Windows / macOS / Linux）
-description: dsh desktop 在 Windows、macOS、Linux 三平台的安装步骤，运行环境如何自动检测，首次启动可能被系统拦截时怎么处理，应用自带安装的 dsh 被杀毒软件隔离时如何加白名单，启动失败时如何用 AI 修复排障，以及日常使用前值得先知道的几件事。
+description: dsh desktop 在 Windows、macOS、Linux 三平台的安装步骤与国内镜像加速：WebView2 缺失时自动引导，macOS 首次打开被拦截如何解除隔离，AppImage 与 .deb 怎么选，自带运行环境面板如何装好 Node，安装包如何核对 SHA256，以及启动失败时如何用 AI 修复排障。
 order: 1
 ---
 
